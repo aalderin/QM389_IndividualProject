@@ -1,0 +1,29 @@
+{
+    "full_threshold": 0.26,
+    "content_only_threshold": 0.25,
+    "full_features": [
+        "category",
+        "duration_sec",
+        "title_length",
+        "thumbnail_face",
+        "upload_hour",
+        "upload_day",
+        "tags_count",
+        "description_length",
+        "subscriber_count"
+    ],
+    "content_only_features": [
+        "category",
+        "duration_sec",
+        "title_length",
+        "thumbnail_face",
+        "upload_hour",
+        "upload_day",
+        "tags_count",
+        "description_length"
+    ],
+    "random_state": 42,
+    "training_size": 9600,
+    "test_size": 2400,
+    "sklearn_version": "1.6.1"
+}
